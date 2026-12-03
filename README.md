@@ -509,16 +509,24 @@ PDF · DOCX · XLSX · CSV · PPTX · Markdown · TXT · EPUB
 
 ### Use Taskade from your AI agent
 
+Build and run Taskade apps from the AI chat you already use, in three steps:
+
+1. **Connect.** Tell your agent: `Set up Taskade for me. Read and follow https://www.taskade.com/SKILL.md`. It reads the [Taskade skill](https://www.taskade.com/SKILL.md) and connects the [hosted Taskade MCP server](https://www.taskade.com/mcp), or shows you how. You sign in with your Taskade account.
+2. **Build an app.** Describe the app. Your agent sends the request to Taskade EVE, you click **Run** in Taskade, and Taskade EVE builds the app with its projects, AI agents, and automations. A build uses AI credits.
+3. **Clone an App Kit.** Ask your agent to find an App Kit in the [Taskade App Factory](https://www.taskade.com/apps) and copy it into your workspace. The copy starts as a draft that you make yours with your own data.
+
+The hosted MCP server is part of every paid plan. The skills are free and open source in [taskade/skills](https://github.com/taskade/skills). The plugin and the local MCP package are in [taskade/mcp](https://github.com/taskade/mcp).
+
 Work in your Taskade workspace from Claude, ChatGPT, Cursor, VS Code, Codex, or any agent that speaks MCP. Pick the door that fits your tool:
 
 | Your tool | How to connect |
 |---|---|
-| **Claude Code** | Install the Taskade plugin (below). It connects the hosted MCP server and adds 7 skills. |
+| **Claude Code** | Install the Taskade plugin (below). It connects the hosted MCP server and adds the Taskade skills. |
 | **Claude, ChatGPT, Cursor, VS Code, Codex** | Add the hosted MCP server `https://www.taskade.com/mcp` and sign in with your Taskade account (OAuth). |
 | **Any other agent** | Tell it: `Set up Taskade for me. Read and follow https://www.taskade.com/SKILL.md`. Or run `npx skills add https://www.taskade.com`. |
 | **Stdio-only clients and scripts** | Run `npx -y @taskade/mcp-server` with a [personal access token](https://www.taskade.com/settings/api) in the `TASKADE_API_KEY` environment variable. [Setup →](https://github.com/taskade/mcp/tree/main/packages/server) |
 
-**What the hosted server and the plugin can do:** Work with your workspaces, projects, tasks, AI agents, and knowledge. It can also run a "When asked" automation and read its run history. It cannot create or edit automations or build an app: Taskade EVE builds Taskade Genesis apps inside Taskade. MCP access needs a paid plan.
+**What the hosted server and the plugin can do:** Work with your workspaces, projects, tasks, AI agents, knowledge, and automations. Create an automation and add its steps, run a "When asked" automation and read its run history, copy an App Kit, and send an app request to Taskade EVE. A new app usually goes live at an unlisted link when its first build ends. To make it public, you click **Publish** in Taskade. MCP access needs a paid plan.
 
 ### Claude Code plugin
 
@@ -527,7 +535,7 @@ claude plugin marketplace add taskade/mcp
 claude plugin install taskade@taskade
 ```
 
-Then run `/mcp` in Claude Code, select the Taskade server, and sign in. The plugin adds 7 skills: a front door, import a spreadsheet, fix an app, status report, back up an app, plan a new app, and getting started.
+Then run `/mcp` in Claude Code, select the Taskade server, and sign in. The plugin adds the Taskade skills. They plan an app for Taskade EVE to build, check and fix an app, copy an App Kit, turn a spreadsheet into an app, publish an app, build an AI agent, fix automations, report on your projects, and more.
 
 🔌 [**Taskade MCP and plugin →**](https://github.com/taskade/mcp) · 🤖 [**llms.txt**](https://www.taskade.com/llms.txt) · ⭐ Star the MCP repo
 
@@ -622,7 +630,7 @@ Taskade bridges both paradigms defined by Andrej Karpathy:
 | **App Kits from the Taskade App Factory** | Browse & clone | Fork & customize | Fork & customize | Fork & customize | Fork & customize |
 | **Agent Hosting Infrastructure** | - | - | ✓ | ✓ | ✓ |
 | **Built-in Analytics** | - | - | - | Advanced analytics | Advanced analytics |
-| **Monthly AI Credits** | 0 (earn free credits) | 10,000 | 50,000 | 150,000 | 1.1 million |
+| **Monthly AI Credits** | 0 (earn free credits) | 10,000 | 50,000 | 150,000 | 1.5 million |
 
 </details>
 
@@ -825,7 +833,7 @@ Yes. Taskade Genesis builds complete apps from natural language prompts. Describ
 <details>
 <summary><b>How does Taskade compare to Cursor, Bolt, or Lovable?</b></summary>
 <br>
-Taskade Genesis gives you a live, hosted app, not only source code. It creates deployed, intelligent living systems with built-in AI agents, workflow automations, and databases. Apps are live instantly. Pricing starts at $0/month.
+Taskade Genesis gives you a live, hosted app, not only source code. It creates deployed, intelligent living systems with built-in AI agents, workflow automations, and databases. A new app usually goes live at an unlisted link when its first build ends. On Pro and up, you can also export the app code to GitHub. Pricing starts at $0/month.
 </details>
 
 <details>
@@ -855,7 +863,7 @@ Taskade AI agents answer from your knowledge, use tools such as web search and f
 <details>
 <summary><b>Can I use Taskade with Claude, ChatGPT, Cursor, or another AI agent?</b></summary>
 <br>
-Yes. Add the hosted <a href="https://github.com/taskade/mcp">Taskade MCP server</a> at <code>https://www.taskade.com/mcp</code>, or install the Taskade plugin in Claude Code. Your agent gets tools for workspaces, projects, tasks, AI agents, and knowledge, and it can run a "When asked" automation. MCP access needs a paid plan. <a href="#use-taskade-from-your-ai-agent">How to connect →</a>
+Yes. Add the hosted <a href="https://github.com/taskade/mcp">Taskade MCP server</a> at <code>https://www.taskade.com/mcp</code>, or install the Taskade plugin in Claude Code. Your agent gets tools for workspaces, projects, tasks, AI agents, knowledge, and automations. It can also copy an App Kit and send an app request to Taskade EVE. MCP access needs a paid plan. <a href="#use-taskade-from-your-ai-agent">How to connect →</a>
 </details>
 
 <details>
