@@ -33,14 +33,16 @@ const fake = {
     ['-----BEGIN ', 'RSA PRIVATE KEY-----', '\n', MIX, '\n', MIX, '\n', '-----END ', 'RSA PRIVATE KEY-----'].join(''),
   // A stateless GitHub App installation token: "ghs_", the app id, "_" and a JWT.
   // The default size is 377 characters, the size of an Actions GITHUB_TOKEN.
-  ghsStateless: (payloadSize = 243, signatureSize = 86) =>
+  // A real payload is a JSON object, so it starts with "eyJ". Pass another start
+  // to check that the rule does not need it.
+  ghsStateless: (payloadSize = 243, signatureSize = 86, payloadStart = ['ey', 'J'].join('')) =>
     [
       'gh',
       's_',
       '15368_',
       ['ey', 'JhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9'].join(''),
       '.',
-      ['ey', 'J', (MIX + '-_').repeat(10)].join('').slice(0, payloadSize),
+      [payloadStart, (MIX + '-_').repeat(10)].join('').slice(0, payloadSize),
       '.',
       [...MIX].reverse().join('').concat('_-').repeat(4).slice(0, signatureSize),
     ].join(''),
@@ -238,7 +240,9 @@ test('a Bearer header with a Taskade token gives one Taskade token hit', () => {
 
 test('a stateless GitHub App installation token is removed in one piece', () => {
   const removed = '[removed: looked like an API key or a token]';
-  for (const token of [fake.ghsStateless(), fake.ghsStateless(360, 112)]) {
+  const otherStart = fake.ghsStateless(243, 86, '');
+  assert.equal(otherStart.split('.')[1].startsWith(['ey', 'J'].join('')), false);
+  for (const token of [fake.ghsStateless(), fake.ghsStateless(360, 112), otherStart]) {
     for (const [input, output] of [
       [`My token is ${token} and it fails.`, `My token is ${removed} and it fails.`],
       [`Run with \`${token}\` set.`, `Run with \`${removed}\` set.`],
