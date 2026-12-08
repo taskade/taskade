@@ -31,6 +31,19 @@ const fake = {
   jwt: () => ['ey', 'JhbGciOiJIUzI1NiJ9', '.', 'ey', 'JzdWIiOiIxMjM0NTY3ODkwIn0', '.', MIX.slice(0, 20)].join(''),
   keyBlock: () =>
     ['-----BEGIN ', 'RSA PRIVATE KEY-----', '\n', MIX, '\n', MIX, '\n', '-----END ', 'RSA PRIVATE KEY-----'].join(''),
+  // A stateless GitHub App installation token: "ghs_", the app id, "_" and a JWT.
+  // The default size is 377 characters, the size of an Actions GITHUB_TOKEN.
+  ghsStateless: (payloadSize = 243, signatureSize = 86) =>
+    [
+      'gh',
+      's_',
+      '15368_',
+      ['ey', 'JhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9'].join(''),
+      '.',
+      ['ey', 'J', (MIX + '-_').repeat(10)].join('').slice(0, payloadSize),
+      '.',
+      [...MIX].reverse().join('').concat('_-').repeat(4).slice(0, signatureSize),
+    ].join(''),
 };
 
 function kinds(text) {
@@ -62,6 +75,18 @@ test('flags a GitHub OAuth token', () => {
 
 test('flags a GitHub fine-grained token', () => {
   assertFlags(`GH_TOKEN=${fake.pat()}`, KIND.secret);
+});
+
+test('flags a stateless GitHub App installation token', () => {
+  assert.equal(fake.ghsStateless().length, 377);
+  assertFlags(`GITHUB_TOKEN=${fake.ghsStateless()}`, KIND.secret);
+});
+
+test('flags a classic GitHub token with the classic rule', () => {
+  for (const prefix of ['p_', 'o_', 'u_', 's_', 'r_']) {
+    const hits = scan(`token ${['gh', prefix, MIX, 'A1b2'].join('')}.`);
+    assert.deepEqual(hits.map((hit) => hit.id), ['github-token']);
+  }
 });
 
 test('flags an sk- key', () => {
@@ -172,6 +197,12 @@ test('does not flag placeholders that the docs use', () => {
   assertClean(['gh', 'p_', 'x'.repeat(36)].join(''));
 });
 
+test('does not flag a word that has "ghs_" inside it', () => {
+  assertClean('highs_and_lows_of_the_stock_market_daily_report_2026');
+  assertClean('highs_and_lows.of_the_stock_market.daily_report_2026');
+  assertClean('She laughs_ at the joke, and the report is fine.');
+});
+
 test('does not flag a file name with @2x or a social handle', () => {
   assertClean('![logo](media/logo@2x.png)');
   assertClean('https://www.youtube.com/@%D0%A0%D0%B0%D1%81');
@@ -203,6 +234,29 @@ test('a Bearer header with a Taskade token gives one Taskade token hit', () => {
   const hits = scan(`Authorization: Bearer ${fake.taskade()}`);
   assert.equal(hits.length, 1);
   assert.equal(hits[0].kind, KIND.taskadeToken);
+});
+
+test('a stateless GitHub App installation token is removed in one piece', () => {
+  const removed = '[removed: looked like an API key or a token]';
+  for (const token of [fake.ghsStateless(), fake.ghsStateless(360, 112)]) {
+    for (const [input, output] of [
+      [`My token is ${token} and it fails.`, `My token is ${removed} and it fails.`],
+      [`Run with \`${token}\` set.`, `Run with \`${removed}\` set.`],
+      [`Authorization: Bearer ${token}`, `Authorization: Bearer ${removed}`],
+    ]) {
+      const { text, hits } = redact(input);
+      assert.equal(text, output);
+      assert.equal(hits.length, 1);
+      assert.equal(hits[0].id, 'github-app-token');
+      assert.equal(hits[0].value, token);
+    }
+  }
+  assert.equal(fake.ghsStateless(360, 112).length, 520);
+});
+
+test('a JWT with no "ghs_" prefix still goes to the JWT rule', () => {
+  const hits = scan(`cookie: session=${fake.jwt()}`);
+  assert.deepEqual(hits.map((hit) => hit.id), ['jwt']);
 });
 
 test('a key block with no end line is removed to the end of the text', () => {
