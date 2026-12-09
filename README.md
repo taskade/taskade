@@ -985,7 +985,7 @@ Taskade is more than this repo. Explore the rest of the ecosystem (and star what
 |---|---|---|
 | [**Taskade MCP**](https://github.com/taskade/mcp) | Official MCP server and Claude Code plugin. Connect Taskade to Claude, ChatGPT, Cursor, and any MCP client. | [![GitHub star count of taskade/mcp.](https://img.shields.io/github/stars/taskade/mcp?style=social)](https://github.com/taskade/mcp) |
 | [**Awesome Vibe Coding**](https://github.com/taskade/awesome-vibe-coding) | A curated guide to building software with AI, the vibe-coding movement. | [![GitHub star count of taskade/awesome-vibe-coding.](https://img.shields.io/github/stars/taskade/awesome-vibe-coding?style=social)](https://github.com/taskade/awesome-vibe-coding) |
-| [**Genesis Sample App**](https://github.com/taskade/taskade-sample-app) | A Workspace DNA template for building AI-powered Taskade Genesis apps. | [![GitHub star count of taskade/taskade-sample-app.](https://img.shields.io/github/stars/taskade/taskade-sample-app?style=social)](https://github.com/taskade/taskade-sample-app) |
+| [**App Kit Template**](https://github.com/taskade/app-kit-template) | A Workspace DNA template for building AI-powered Taskade Genesis apps. | [![GitHub star count of taskade/app-kit-template.](https://img.shields.io/github/stars/taskade/app-kit-template?style=social)](https://github.com/taskade/app-kit-template) |
 | [**Taskade Docs**](https://github.com/taskade/docs) | Source for [docs.taskade.com](https://docs.taskade.com): REST & Action API reference, Genesis app building, AI agents, and automations. PRs welcome. | [![GitHub star count of taskade/docs.](https://img.shields.io/github/stars/taskade/docs?style=social)](https://github.com/taskade/docs) |
 | [**Taskade Skills**](https://github.com/taskade/skills) | Agent skills for Taskade: build AI apps, agents, and automations from Claude Code, Cursor, and Codex. Install with `npx skills add taskade/skills`. | [![GitHub star count of taskade/skills.](https://img.shields.io/github/stars/taskade/skills?style=social)](https://github.com/taskade/skills) |
 | [**Integration Kit**](https://github.com/taskade/integrations) | Public source-of-truth for Taskade actions & triggers across Zapier and n8n, built on the public API. | [![GitHub star count of taskade/integrations.](https://img.shields.io/github/stars/taskade/integrations?style=social)](https://github.com/taskade/integrations) |
@@ -1024,7 +1024,7 @@ Taskade is more than this repo. Explore the rest of the ecosystem (and star what
 - [taskade/docs: source of the Taskade docs](https://github.com/taskade/docs)
 - [taskade/integrations: the Taskade Integration Kit for Zapier, n8n and Make](https://github.com/taskade/integrations)
 - [taskade/awesome-vibe-coding: a curated list of vibe-coding tools](https://github.com/taskade/awesome-vibe-coding)
-- [taskade/taskade-sample-app: a template for your own App Kit](https://github.com/taskade/taskade-sample-app)
+- [taskade/app-kit-template: a template for your own App Kit](https://github.com/taskade/app-kit-template)
 - [taskade/tasks.md: the build ledger a coding agent keeps](https://github.com/taskade/tasks.md)
 
 </td>
