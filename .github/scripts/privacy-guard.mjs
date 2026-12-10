@@ -95,6 +95,14 @@ export const DETECTORS = Object.freeze([
     accept: realSecret,
   },
   {
+    // A GitHub App installation token in the stateless form: "ghs_", the app id,
+    // "_" and a JWT. The Actions GITHUB_TOKEN uses this form. The rule needs the
+    // two dots of the JWT, so a classic "ghs_" token still goes to the next rule.
+    id: 'github-app-token',
+    kind: KIND.secret,
+    regex: /(?<![A-Za-z0-9_])ghs_[A-Za-z0-9_-]{6,}\.[A-Za-z0-9_-]{16,}\.[A-Za-z0-9_-]{16,}/g,
+  },
+  {
     id: 'github-token',
     kind: KIND.secret,
     regex: /(?<![A-Za-z0-9_])(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,})/g,
