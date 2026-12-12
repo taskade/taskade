@@ -563,7 +563,7 @@ Create a key in [Settings > API](https://www.taskade.com/settings/api). 📖 [**
 | **[Integration Kit](https://github.com/taskade/integrations)** | Open-source Zapier/n8n actions & triggers built on the public API |
 | **[Webhooks](https://docs.taskade.com/developers/webhooks)** | Receive real-time events from your workspace |
 | **[OAuth 2.0](https://docs.taskade.com/developers/authentication)** | Secure third-party authentication |
-| **BYOK** | Bring your own AI model keys (Pro plan and up) |
+| **[BYOK](https://www.taskade.com/learn/account/byok)** | Bring your own AI provider key: OpenAI, Anthropic and Google on Pro and up, and more providers, such as OpenRouter, Groq and Mistral, on Business and up. The key runs agents, Taskade EVE and automation AI steps |
 | **Custom Agent Tools** | Extend agents with custom API integrations |
 | **Embeddable Apps** | Embed Taskade apps and agents anywhere |
 
@@ -845,7 +845,7 @@ Taskade runs your work with AI agents that think and act, automations that run 2
 <details>
 <summary><b>What AI models does Taskade use?</b></summary>
 <br>
-Taskade provides frontier AI models, such as OpenAI GPT, open-weight models, and more. Auto picks a model for each task, and you can pick a different model for each agent. On Pro and up, connect your own API key (BYOK) to use Anthropic Claude and Google Gemini models too.
+Taskade provides frontier AI models, such as OpenAI GPT, open-weight models, and more. Auto picks a model for each task, and you can pick a different model for each agent. On Pro and up, connect your own API key (BYOK) to use Anthropic Claude and Google Gemini models too. Business and up adds more providers, such as OpenRouter, Groq, Mistral and DeepSeek. The provider bills the model use. [Set up BYOK →](https://www.taskade.com/learn/account/byok)
 </details>
 
 <details>
