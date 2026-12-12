@@ -845,7 +845,7 @@ Taskade runs your work with AI agents that think and act, automations that run 2
 <details>
 <summary><b>What AI models does Taskade use?</b></summary>
 <br>
-Taskade provides frontier AI models, such as OpenAI GPT, open-weight models, and more. Auto picks a model for each task, and you can pick a different model for each agent. On Pro and up, connect your own API key (BYOK) to use Anthropic Claude and Google Gemini models too. Business and up adds more providers, such as OpenRouter, Groq, Mistral and DeepSeek. The provider bills the model use. [Set up BYOK →](https://www.taskade.com/learn/account/byok)
+Taskade provides frontier AI models, such as OpenAI GPT, open-weight models, and more. Auto picks a model for each task, and you can pick a different model for each agent. On Pro and up, connect your own API key (BYOK) to use Anthropic Claude and Google Gemini models too. Business and up add more providers, such as OpenRouter, Groq, Mistral and DeepSeek. The provider bills the model use. [Set up BYOK →](https://www.taskade.com/learn/account/byok)
 </details>
 
 <details>
