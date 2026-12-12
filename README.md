@@ -515,18 +515,18 @@ Build and run Taskade apps from the AI chat you already use, in three steps:
 2. **Build an app.** Describe the app. Your agent sends the request to Taskade EVE, you click **Run** in Taskade, and Taskade EVE builds the app with its projects, AI agents, and automations. A build uses AI credits.
 3. **Clone an App Kit.** Ask your agent to find an App Kit in the [Taskade App Factory](https://www.taskade.com/apps) and copy it into your workspace. The copy starts as a draft that you make yours with your own data.
 
-The hosted MCP server is part of every paid plan. The skills are free and open source in [taskade/skills](https://github.com/taskade/skills). The plugin and the local MCP package are in [taskade/mcp](https://github.com/taskade/mcp).
+The hosted MCP server works on every Taskade plan, Free included. Each person gets a daily number of MCP calls, set by the plan of the workspace. The skills are free and open source in [taskade/skills](https://github.com/taskade/skills). The plugin and the local MCP package are in [taskade/mcp](https://github.com/taskade/mcp).
 
-Work in your Taskade workspace from Claude, ChatGPT, Cursor, VS Code, Codex, or any agent that speaks MCP. Pick the door that fits your tool:
+Work in your Taskade workspace from Claude, ChatGPT, Grok Build (formerly Cursor), VS Code, Codex, or any agent that speaks MCP. Pick the door that fits your tool:
 
 | Your tool | How to connect |
 |---|---|
 | **Claude Code** | Install the Taskade plugin (below). It connects the hosted MCP server and adds the Taskade skills. |
-| **Claude, ChatGPT, Cursor, VS Code, Codex** | Add the hosted MCP server `https://www.taskade.com/mcp` and sign in with your Taskade account (OAuth). |
+| **Claude, ChatGPT, Grok Build (formerly Cursor), VS Code, Codex** | Add the hosted MCP server `https://www.taskade.com/mcp` and sign in with your Taskade account (OAuth). |
 | **Any other agent** | Tell it: `Set up Taskade for me. Read and follow https://www.taskade.com/SKILL.md`. Or run `npx skills add https://www.taskade.com`. |
 | **Stdio-only clients and scripts** | Run `npx -y @taskade/mcp-server` with a [personal access token](https://www.taskade.com/settings/api) in the `TASKADE_API_KEY` environment variable. [Setup →](https://github.com/taskade/mcp/tree/main/packages/server) |
 
-**What the hosted server and the plugin can do:** Work with your workspaces, projects, tasks, AI agents, knowledge, and automations. Create an automation and add its steps, run a "When asked" automation and read its run history, copy an App Kit, and send an app request to Taskade EVE. A new app usually goes live at an unlisted link when its first build ends. To make it public, you click **Publish** in Taskade. MCP access needs a paid plan.
+**What the hosted server and the plugin can do:** Work with your workspaces, projects, tasks, AI agents, knowledge, and automations. Create an automation and add its steps, run a "When asked" automation and read its run history, copy an App Kit, and send an app request to Taskade EVE. A new app usually goes live at an unlisted link when its first build ends. To make it public, you click **Publish** in Taskade. MCP access works on every plan, Free included. A Free account needs a verified email.
 
 ### Claude Code plugin
 
@@ -558,7 +558,7 @@ Create a key in [Settings > API](https://www.taskade.com/settings/api). 📖 [**
 | Tool | Description |
 |---|---|
 | **[REST API v2](https://www.taskade.com/api/documentation/v2)** | Workspace, project, task, and agent management |
-| **[MCP Server](https://github.com/taskade/mcp)** | Hosted at `https://www.taskade.com/mcp`, for Claude, ChatGPT, Cursor, VS Code, and Codex |
+| **[MCP Server](https://github.com/taskade/mcp)** | Hosted at `https://www.taskade.com/mcp`, for Claude, ChatGPT, Grok Build (formerly Cursor), VS Code, and Codex |
 | **[Agent API](https://www.taskade.com/docs)** | Deploy and manage agents programmatically |
 | **[Integration Kit](https://github.com/taskade/integrations)** | Open-source Zapier/n8n actions & triggers built on the public API |
 | **[Webhooks](https://docs.taskade.com/developers/webhooks)** | Receive real-time events from your workspace |
@@ -861,15 +861,15 @@ Taskade AI agents answer from your knowledge, use tools such as web search and f
 </details>
 
 <details>
-<summary><b>Can I use Taskade with Claude, ChatGPT, Cursor, or another AI agent?</b></summary>
+<summary><b>Can I use Taskade with Claude, ChatGPT, Grok Build (formerly Cursor), or another AI agent?</b></summary>
 <br>
-Yes. Add the hosted <a href="https://github.com/taskade/mcp">Taskade MCP server</a> at <code>https://www.taskade.com/mcp</code>, or install the Taskade plugin in Claude Code. Your agent gets tools for workspaces, projects, tasks, AI agents, knowledge, and automations. It can also copy an App Kit and send an app request to Taskade EVE. MCP access needs a paid plan. <a href="#use-taskade-from-your-ai-agent">How to connect →</a>
+Yes. Add the hosted <a href="https://github.com/taskade/mcp">Taskade MCP server</a> at <code>https://www.taskade.com/mcp</code>, or install the Taskade plugin in Claude Code. Your agent gets tools for workspaces, projects, tasks, AI agents, knowledge, and automations. It can also copy an App Kit and send an app request to Taskade EVE. MCP access works on every plan, Free included. <a href="#use-taskade-from-your-ai-agent">How to connect →</a>
 </details>
 
 <details>
-<summary><b>How do I connect Claude Code or Cursor to Taskade?</b></summary>
+<summary><b>How do I connect Claude Code or Grok Build (formerly Cursor) to Taskade?</b></summary>
 <br>
-In Claude Code, run <code>claude plugin marketplace add taskade/mcp</code> and <code>claude plugin install taskade@taskade</code>, then sign in from <code>/mcp</code>. In Cursor, add the hosted MCP server <code>https://www.taskade.com/mcp</code> and sign in with your Taskade account. The hosted MCP server is part of every paid plan. <a href="https://www.taskade.com/docs/mcp">Read the MCP docs →</a>
+In Claude Code, run <code>claude plugin marketplace add taskade/mcp</code> and <code>claude plugin install taskade@taskade</code>, then sign in from <code>/mcp</code>. In Grok Build (formerly Cursor), add the hosted MCP server <code>https://www.taskade.com/mcp</code> and sign in with your Taskade account. The hosted MCP server works on every Taskade plan, Free included. <a href="https://www.taskade.com/docs/mcp">Read the MCP docs →</a>
 </details>
 
 <details>
@@ -983,11 +983,11 @@ Taskade is more than this repo. Explore the rest of the ecosystem (and star what
 
 | Project | What it is | Stars |
 |---|---|---|
-| [**Taskade MCP**](https://github.com/taskade/mcp) | Official MCP server and Claude Code plugin. Connect Taskade to Claude, ChatGPT, Cursor, and any MCP client. | [![GitHub star count of taskade/mcp.](https://img.shields.io/github/stars/taskade/mcp?style=social)](https://github.com/taskade/mcp) |
+| [**Taskade MCP**](https://github.com/taskade/mcp) | Official MCP server and Claude Code plugin. Connect Taskade to Claude, ChatGPT, Grok Build (formerly Cursor), and any MCP client. | [![GitHub star count of taskade/mcp.](https://img.shields.io/github/stars/taskade/mcp?style=social)](https://github.com/taskade/mcp) |
 | [**Awesome Vibe Coding**](https://github.com/taskade/awesome-vibe-coding) | A curated guide to building software with AI, the vibe-coding movement. | [![GitHub star count of taskade/awesome-vibe-coding.](https://img.shields.io/github/stars/taskade/awesome-vibe-coding?style=social)](https://github.com/taskade/awesome-vibe-coding) |
 | [**App Kit Template**](https://github.com/taskade/app-kit-template) | A Workspace DNA template for building AI-powered Taskade Genesis apps. | [![GitHub star count of taskade/app-kit-template.](https://img.shields.io/github/stars/taskade/app-kit-template?style=social)](https://github.com/taskade/app-kit-template) |
 | [**Taskade Docs**](https://github.com/taskade/docs) | Source for [docs.taskade.com](https://docs.taskade.com): REST & Action API reference, Genesis app building, AI agents, and automations. PRs welcome. | [![GitHub star count of taskade/docs.](https://img.shields.io/github/stars/taskade/docs?style=social)](https://github.com/taskade/docs) |
-| [**Taskade Skills**](https://github.com/taskade/skills) | Agent skills for Taskade: build AI apps, agents, and automations from Claude Code, Cursor, and Codex. Install with `npx skills add taskade/skills`. | [![GitHub star count of taskade/skills.](https://img.shields.io/github/stars/taskade/skills?style=social)](https://github.com/taskade/skills) |
+| [**Taskade Skills**](https://github.com/taskade/skills) | Agent skills for Taskade: build AI apps, agents, and automations from Claude Code, Grok Build (formerly Cursor), and Codex. Install with `npx skills add taskade/skills`. | [![GitHub star count of taskade/skills.](https://img.shields.io/github/stars/taskade/skills?style=social)](https://github.com/taskade/skills) |
 | [**Integration Kit**](https://github.com/taskade/integrations) | Public source-of-truth for Taskade actions & triggers across Zapier and n8n, built on the public API. | [![GitHub star count of taskade/integrations.](https://img.shields.io/github/stars/taskade/integrations?style=social)](https://github.com/taskade/integrations) |
 
 ### Star history
