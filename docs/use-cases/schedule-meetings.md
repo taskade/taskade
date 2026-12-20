@@ -83,7 +83,7 @@ Give it one or two examples of how you like summaries written — short, decisio
 Turn the loop into rules: *when a meeting is confirmed → create the calendar invite and attach the agenda*; *when notes are added → run the Notes agent*; *when the summary is generated → create the action items as tasks and email the summary to attendees*; *the morning of a meeting → post the agenda to the team channel*.
 
 **5. Publish and share.**
-Genesis apps are hosted with login built in. Share the workspace with your team, give each person a view filtered to their meetings and their action items, and — if you need an external-facing booking page so clients or candidates can pick a time — Genesis can add a public form, a custom domain (Pro plan and up), and auth.
+Genesis apps are hosted with login built in. Share the workspace with your team, give each person a view filtered to their meetings and their action items, and — if you need an external-facing booking page so clients or candidates can pick a time — Genesis can add a public form, a custom domain (Starter plan and up), and auth.
 
 > **Tip:** Start with one recurring meeting — your weekly team sync. Get the agenda template and the Notes agent right on that one meeting before you point the app at every meeting on your calendar.
 
@@ -167,7 +167,7 @@ You drop in your raw notes or a transcript, and an AI Notes agent writes the sum
 When the summary is generated, an automation creates each action item as a task in your workspace with an owner and a due date. They appear in the assignee's normal view, not buried in a notes doc.
 
 **Can clients or candidates book time themselves?**
-Yes. Genesis can publish an external-facing booking page with a public form, a custom domain (Pro plan and up), and login — so people outside your workspace can pick a slot, while the meeting record still lands inside your workspace.
+Yes. Genesis can publish an external-facing booking page with a public form, a custom domain (Starter plan and up), and login — so people outside your workspace can pick a slot, while the meeting record still lands inside your workspace.
 
 **How is this different from a standalone scheduling tool?**
 A booking tool is built to find a time. A Taskade meeting workspace carries the whole loop — find a time, run the meeting against an agenda, summarize it, and turn decisions into tracked tasks with follow-up automations — in one place, so nothing gets re-keyed between tools.

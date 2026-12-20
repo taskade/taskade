@@ -107,7 +107,7 @@ Paste in your real rubric. Give the Outreach-Writer two or three example message
 Turn the handoffs into rules: *when a candidate is created → Screener runs*; *when status changes to Review → notify the hiring manager*; *when a candidate replies yes → Scheduler proposes times*. The team now runs without you nudging it.
 
 **5. Publish and share.**
-Genesis apps are hosted, with login built in. Share the tracker with your hiring team, give the hiring manager a filtered view, and — if you want a candidate-facing piece like an application form or status portal — Genesis can add auth, a custom domain (Pro plan and up), and even payments for paid assessments.
+Genesis apps are hosted, with login built in. Share the tracker with your hiring team, give the hiring manager a filtered view, and — if you want a candidate-facing piece like an application form or status portal — Genesis can add auth, a custom domain (Starter plan and up), and even payments for paid assessments.
 
 If you'd rather start from a structured base and layer agents on top, the [run hiring and applicant tracking](./run-hiring-applicant-tracking.md) guide walks through the same pipeline from a project-first angle.
 

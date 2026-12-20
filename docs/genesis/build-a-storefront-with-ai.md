@@ -102,7 +102,7 @@ Here's the actual path from a sentence to a store you can take orders on.
 
 **4. Connect Stripe.** Link your own Stripe account so checkout takes real payments into your account. Test it with Stripe's test mode, then flip to live.
 
-**5. Publish.** Push the store live on a Taskade-hosted URL, or **connect your own custom domain** (Pro and up) so customers see *your* brand. Hosting is handled — there's no server to provision.
+**5. Publish.** Push the store live on a Taskade-hosted URL, or **connect your own custom domain** (Starter and up) so customers see *your* brand. Hosting is handled — there's no server to provision.
 
 **6. Sell, then iterate.** Take orders, fulfill from the orders table, watch the dashboard. When you want a new product type, a discount code, or a different confirmation email, you change the app — you don't start a new project.
 
@@ -139,7 +139,7 @@ Every change is reversible, and nothing requires touching code.
 When the store is ready, you publish it the same way you'd publish any Genesis app:
 
 1. **Set checkout to live.** Switch Stripe from test mode to live so real payments process into your account.
-2. **Choose your URL.** Ship on a Taskade-hosted address, or **connect a custom domain** (Pro and up) so customers land on `yourstore.com`. Hosting, SSL, and uptime are handled for you.
+2. **Choose your URL.** Ship on a Taskade-hosted address, or **connect a custom domain** (Starter and up) so customers land on `yourstore.com`. Hosting, SSL, and uptime are handled for you.
 3. **Go live.** Share the link, run your launch, and start taking orders. Updates you make to the app publish without taking the store down.
 
 Because it's hosted for you, there's no server to manage, no deploy pipeline, and no separate billing for infrastructure — the store you described is the store that's live.

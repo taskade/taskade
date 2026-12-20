@@ -32,7 +32,7 @@ Both can hold your data. The difference is what happens *next*.
 | **Persistent agent memory** | See [Airtable AI](https://www.airtable.com/platform/ai). | Agents draw on your projects, notes, and uploaded knowledge as a persistent memory layer, so context carries across conversations and runs. |
 | **Build an app from a prompt (Taskade Genesis)** | Omni builds apps from conversation. See [Airtable AI](https://www.airtable.com/platform/ai). | Taskade Genesis turns a plain-English prompt into a complete, hosted app — database, UI, agents, automations, auth, payments, and domain — not just a starter base. |
 | **In-app payments (Stripe checkout)** | Check Airtable's current features. | Genesis apps can include Stripe checkout so a generated app can take payments out of the box, no separate billing tool to stitch in. |
-| **App hosting & custom domains** | Interfaces and Portals. Check Airtable's current features. | Genesis apps publish to a live hosted URL and can run on your own custom domain (Pro and up) — no deploy step, no engineer. |
+| **App hosting & custom domains** | Interfaces and Portals. Check Airtable's current features. | Genesis apps publish to a live hosted URL and can run on your own custom domain (Starter and up) — no deploy step, no engineer. |
 | **Automations / workflows** | Strong, mature automations, triggers, and scripting — capable, with a learning curve for advanced logic. | Built-in automations plus workflow generation you describe in plain English; agents can run as steps inside a flow. |
 
 A note on honesty: pricing and feature tiers change for both products. Treat the table as a map of *categories*, not a quote. Check each vendor's live pricing page before you decide.

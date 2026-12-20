@@ -160,7 +160,7 @@ When the desk is ready, publishing is a step, not a project.
 1. **Turn the app live.** Genesis hosts it — there's nothing to deploy and no server to manage.
 2. **Share the portal.** Send customers the login link, or embed the ticket-intake form directly on your website or help center.
 3. **Set permissions.** Decide who on your team can see and work tickets, and what customers can see in the portal (their own tickets, not everyone's).
-4. **Point a domain at it (Pro and up).** Put the portal on a subdomain of your own brand so it feels like a native part of your product.
+4. **Point a domain at it (Starter and up).** Put the portal on a subdomain of your own brand so it feels like a native part of your product.
 
 From here the desk runs on its own: customers submit, triage sorts, the reply agent drafts, automations move statuses, and your team handles the cases that need a person — with the analytics dashboard showing you the whole picture.
 
