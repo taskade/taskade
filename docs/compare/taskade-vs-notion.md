@@ -31,7 +31,7 @@ Both can hold your notes and projects. The real decision is whether you mainly w
 | Learning curve | Steeper for advanced databases | Lower for AI/automation; you describe, it builds |
 | Persistent agent memory | See [Notion AI](https://www.notion.com/product/ai) | Agents carry memory across sessions, trained on your workspace knowledge |
 | In-app payments (Stripe checkout) | Check Notion's current features | Genesis apps include Stripe checkout, so customers can pay inside the app |
-| App hosting & custom domains | Public pages and [Notion Sites](https://www.notion.com/product/sites) | Genesis apps are hosted at a real URL with custom-domain support (Pro and up) |
+| App hosting & custom domains | Public pages and [Notion Sites](https://www.notion.com/product/sites) | Genesis apps are hosted at a real URL with custom-domain support (Starter and up) |
 
 A note on fairness: both products move fast and add features constantly, so treat the table as a snapshot of the *shape* of each tool rather than a frozen spec sheet. Check both vendors' current plans before deciding — especially on pricing and AI limits. For the latest on the agent, payments, and hosting capabilities above, see [recent Taskade Genesis updates](../genesis/whats-new.md).
 

@@ -141,7 +141,7 @@ A realistic first afternoon, for a non-technical founder:
 1. **Describe your agent.** "Build me a support chatbot named Team Pulse, trained on my help docs, that runs a daily check-in." Deploy it into Slack.
 2. **Describe your shop.** "Build an online store for my product line with a dashboard showing inventory and orders side by side, Stripe checkout, and an alert when stock is low." Connect your Stripe account.
 3. **Describe your invoicing.** "Generate branded invoice PDFs from my project notes, show me payment status, and send friendly reminders when an invoice is overdue."
-4. **Publish.** Each app goes live on a URL — and on your own custom domain (Pro and up) when you're ready.
+4. **Publish.** Each app goes live on a URL — and on your own custom domain (Starter and up) when you're ready.
 
 You wrote sentences. Genesis built apps. The agent is answering questions, the shop is taking orders, and the invoices are getting paid — and you didn't open a code editor or hire anyone.
 

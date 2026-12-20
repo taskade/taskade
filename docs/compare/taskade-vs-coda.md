@@ -20,7 +20,7 @@ This page is written to be fair. Coda is an excellent product, and for power use
 | **Building approach** | Describe the app in plain English; Genesis builds it. | A human assembles tables, formulas, buttons, and Packs by hand. |
 | **AI & agents** | AI-native core: custom multi-agent teams with shared memory and tools. | [Coda AI](https://coda.io/product/ai), included for Doc Makers. |
 | **Multi-agent** | Multi-agent workspaces — agents collaborate, hand off, and run as a team. | See [Coda AI](https://coda.io/product/ai). |
-| **App output** | A standalone, hosted app with sign-in, payments, and a custom domain (Pro and up). | An interactive doc that lives inside Coda. |
+| **App output** | A standalone, hosted app with sign-in, payments, and a custom domain (Starter and up). | An interactive doc that lives inside Coda. |
 | **Automations** | Visual automation flows plus an AI workflow generator; describe it, get a flow. | Automations and buttons inside a doc; mature and flexible for in-doc logic. |
 | **Integrations** | 100+ integrations (Taskade's claim) — Slack, Stripe, Gmail, Notion, and more. | 600+ Packs — a large, well-established connector ecosystem. |
 | **In-app payments** | Yes — Genesis apps support Stripe-backed checkout and paywalls out of the box. | Check Coda's current features. |

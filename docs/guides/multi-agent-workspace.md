@@ -130,7 +130,7 @@ Genesis is the prompt → working app loop. You describe what you want; you get 
 2. **Describe the outcome in plain English.** *"A research workspace where one agent gathers sources, a second drafts a brief, and a third reviews it before it's marked done."* Describe the result, not the schema.
 3. **Watch it build.** Genesis generates the projects, the agent roles, and the automations that connect them — a working multi-agent workspace, not a mockup.
 4. **Run it and refine.** Trigger the chain, watch the agents hand off (that's the run in the GIF above), then adjust a role or prompt in click-to-edit. Changes are live immediately.
-5. **Share or ship.** Invite your team into the same workspace, or publish the app on its own domain (Pro plan and up).
+5. **Share or ship.** Invite your team into the same workspace, or publish the app on its own domain (Starter plan and up).
 
 No engineers, no months-long project. An enterprise customer who built a production app this way put it bluntly: *"What I accomplished in a few weeks would have taken a team of 40+ and 18 months in the Fortune 500."* That's the point — **build without permission.**
 

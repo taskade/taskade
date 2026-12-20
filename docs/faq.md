@@ -32,7 +32,7 @@ Yes. Genesis apps support Stripe-backed checkout and paywalls built in, so an ap
 
 ### Can I clone an existing app instead of starting from a blank prompt?
 
-Yes. You can clone a live App Kit from the [Taskade App Factory](https://www.taskade.com/apps) in about a minute — data, AI agents, and automations already wired up — then rename it, add your data, add a login, and publish on your own domain (Pro and up).
+Yes. You can clone a live App Kit from the [Taskade App Factory](https://www.taskade.com/apps) in about a minute — data, AI agents, and automations already wired up — then rename it, add your data, add a login, and publish on your own domain (Starter and up).
 
 ### What's the difference between vibe coding and what Genesis does?
 

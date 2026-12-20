@@ -136,7 +136,7 @@ A CRM that lives at a random URL feels like a tool you rent. One on your own dom
 
 1. **Finish and test the app.** Add a few real records, click through the screens, confirm the agents and automations behave. Publish only what you would actually use.
 2. **Publish from Genesis.** The app becomes a hosted, live application with sign-in — no deploy step, no server to manage, no engineer to ask.
-3. **Connect your domain (Pro and up).** Point a domain you own (e.g. `crm.yourcompany.com`) at the published app so your team reaches it at an address that looks and feels like yours.
+3. **Connect your domain (Starter and up).** Point a domain you own (e.g. `crm.yourcompany.com`) at the published app so your team reaches it at an address that looks and feels like yours.
 4. **Invite the team and set access.** Send the sign-in link and control who can see and edit what. The login layer you asked for in the prompt is doing its job from here on.
 
 From your team's side, the result is simple: they go to your URL, sign in, and use a CRM that was built around how your business actually sells.

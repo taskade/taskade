@@ -26,7 +26,7 @@ This page is written to be fair. ClickUp is a strong, mature product, and for so
 | **Persistent agent memory** | Yes — agents remember your projects, notes, and uploaded knowledge across sessions. | See [ClickUp AI](https://clickup.com/ai). |
 | **Build an app from a prompt (Taskade Genesis)** | Yes — describe an app in plain English and get a complete, working app. | Check ClickUp's current features. |
 | **In-app payments (Stripe checkout)** | Yes — Genesis apps can take payments via Stripe checkout out of the box. | Check ClickUp's current features. |
-| **App hosting & custom domains** | Yes — Genesis apps are hosted with sign-in and can run on your own custom domain (Pro and up). | Check ClickUp's current features. |
+| **App hosting & custom domains** | Yes — Genesis apps are hosted with sign-in and can run on your own custom domain (Starter and up). | Check ClickUp's current features. |
 | **Automations / workflows** | Visual automation flows plus an AI workflow generator that builds a flow from a sentence. | Mature, rule-based automations (triggers/actions) with a large, well-documented action library. |
 
 *Feature availability and pricing change often. Verify current details on [taskade.com](https://www.taskade.com) and clickup.com before deciding.*

@@ -70,7 +70,7 @@ Inventory, fleets, and headcount — the mission-critical machinery.
 1. **Open** any app above and click **Clone** — you get your own copy in about a minute, agents and automations included.
 2. **Make it yours** — rename it, add your data, and tweak the workflow to match how you actually work.
 3. **[Add a login](../use-cases/clone-and-customize-apps.md)** so the right people can use it — no backend to set up.
-4. **Publish** on your own custom domain (Pro and up) and share the link.
+4. **Publish** on your own custom domain (Starter and up) and share the link.
 
 No code. No setup. No starting from scratch.
 

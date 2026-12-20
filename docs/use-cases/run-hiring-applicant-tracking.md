@@ -70,7 +70,7 @@ The pipeline should move itself between the moments that need a human:
 
 ### 5. Publish and share
 
-Genesis apps are hosted with login built in. Invite your hiring team into the same workspace, and give each manager a filtered view that shows only their reqs. If you want a candidate-facing piece — a public application form that drops new applicants straight into the pipeline, or a simple status page — Genesis can add that, with a custom domain (Pro plan and up) and even payments if you ever run paid skills assessments.
+Genesis apps are hosted with login built in. Invite your hiring team into the same workspace, and give each manager a filtered view that shows only their reqs. If you want a candidate-facing piece — a public application form that drops new applicants straight into the pipeline, or a simple status page — Genesis can add that, with a custom domain (Starter plan and up) and even payments if you ever run paid skills assessments.
 
 > **Tip:** Start with one open role. Get the Screener's rubric right on a single requisition before you point the app at every position you're hiring for. One good pipeline teaches you what the next nine should look like.
 
@@ -164,7 +164,7 @@ No, and you shouldn't set it up to. The recommended design has agents score and 
 An off-the-shelf ATS is built to store candidates and move them through stages. A Taskade hiring app does the tracking *and* gives you AI screening and scheduling, *and* you build it to fit your exact process instead of bending your process to fit the software. When your hiring changes, you change the app in click-to-edit.
 
 **Can candidates apply directly into the pipeline?**
-Yes. Genesis can generate a public application form (on its own domain with Pro and up) that drops new applicants straight into the *Applied* stage, where the Screener picks them up.
+Yes. Genesis can generate a public application form (on its own domain with Starter and up) that drops new applicants straight into the *Applied* stage, where the Screener picks them up.
 
 **Where should I start?**
 Build the app for one open role, get the Screener's rubric right, then add roles and automations once that first pipeline is moving the way you'd move it by hand.
