@@ -53,6 +53,8 @@
 
 ## What you can build
 
+Describe the tool your business needs, and Taskade Genesis builds it as a live app: a [client portal](https://www.taskade.com/apps/portals), a [CRM](https://www.taskade.com/apps/crms), a [booking page](https://www.taskade.com/apps/booking), an [invoice tool](https://www.taskade.com/apps/invoices) or an [online store](https://www.taskade.com/apps/commerce).
+
 Apps, AI agents, automations, and your data, in one workspace. Each block opens its page.
 
 <table>
@@ -87,7 +89,7 @@ Apps, AI agents, automations, and your data, in one workspace. Each block opens 
 <td align="center" valign="top" width="25%">
 <a href="https://www.taskade.com/learn/genesis/publishing"><img src="https://www.taskade.com/static_images/newsletter-gifs/2025-12-30-the-taskade-genesis-loop.gif" width="200" alt="The same published app runs on a phone and on a desktop browser."></a><br>
 <b><a href="https://www.taskade.com/learn/genesis/publishing">Publish and share</a></b><br>
-<sub>App sign-in. Custom domains on Pro and up.</sub>
+<sub>App sign-in. Custom domains on Starter and up.</sub>
 </td>
 <td align="center" valign="top" width="25%">
 <a href="https://www.taskade.com/apps"><img src="https://www.taskade.com/static_images/newsletter-gifs/2026-04-14-app-kits-share-publish.gif" width="200" alt="A recipe planner App Kit open in the Taskade App Factory, with a Clone app kit button."></a><br>
@@ -111,7 +113,7 @@ https://www.taskade.com/SKILL.md</pre>
 ## Contents
 
 - [What you can build](#what-you-can-build) · [What is Taskade?](#what-is-taskade) · [Why Taskade](#why-taskade-build-without-permission) · [Key Features](#key-features)
-- [AI App Builder](#-taskade-genesis-ai-app-builder) · [AI Agents](#-ai-agents) · [Workflow Automation](#-workflow-automation) · [Collaboration & Views](#-collaboration--views) · [Knowledge & AI Training](#-knowledge--ai-training)
+- [AI App Builder](#%EF%B8%8F-taskade-genesis-ai-app-builder) · [AI Agents](#-ai-agents) · [Workflow Automation](#-workflow-automation) · [Collaboration & Views](#-collaboration--views) · [Knowledge & AI Training](#-knowledge--ai-training)
 - [Use Taskade from your AI agent](#use-taskade-from-your-ai-agent) · [Claude Code plugin](#claude-code-plugin) · [Public API](#public-api)
 - [Platforms & Downloads](#-platforms--downloads) · [Integrations](#-integrations) · [Feature Comparison](#feature-comparison) · [Getting Started](#getting-started)
 - [FAQ](#faq) · [Learn & Compare](#learn--compare) · [Taskade Ecosystem](#taskade-ecosystem) · [Taskade Links](#taskade-links) · [Community](#community)
@@ -199,7 +201,7 @@ What that means in practice:
 
 | | Feature | Description |
 |:---:|---|---|
-| 🏗️ | [**Taskade Genesis AI App Builder**](#-taskade-genesis-ai-app-builder) | Turn one prompt into a live, shareable app: dashboards, CRMs, portals, forms, websites |
+| 🏗️ | [**Taskade Genesis AI App Builder**](#%EF%B8%8F-taskade-genesis-ai-app-builder) | Turn one prompt into a live, shareable app: dashboards, CRMs, portals, forms, websites |
 | 🤖 | [**Custom AI Agents**](#-ai-agents) | Build, train, and deploy intelligent agents that work autonomously |
 | ⚡ | [**Workflow Automation**](#-workflow-automation) | Triggers, actions, and multi-step flows connected to 100+ services |
 | 👥 | [**Real-Time Collaboration**](#-collaboration--views) | Multiplayer editing, video calls, and AI + human workflows |
@@ -223,13 +225,13 @@ What that means in practice:
 
 | Build Apps From One Prompt | AI Agents That Think | Workflows That Run |
 |:---:|:---:|:---:|
-| <img src="https://www.taskade.com/static_images/marketing-dashboard.gif" width="280" alt="Taskade Genesis builds a marketing performance dashboard app from one prompt, then shows its projects, AI agents and automation flow."> | <img src="media/agents/agent-generator.gif" width="280" alt="A one-line description in Generate Your AI Agent becomes a social media planner agent with instructions and tools."> | <img src="media/automations/automation-flows.gif" width="280" alt="A one-line prompt becomes a five-step automation with a trigger and its actions."> |
+| <img src="https://www.taskade.com/static_images/marketing-dashboard.gif" width="250" alt="Taskade Genesis builds a marketing performance dashboard app from one prompt, then shows its projects, AI agents and automation flow."> | <img src="media/agents/agent-generator.gif" width="250" alt="A one-line description in Generate Your AI Agent becomes a social media planner agent with instructions and tools."> | <img src="media/automations/automation-flows.gif" width="250" alt="A one-line prompt becomes a five-step automation with a trigger and its actions."> |
 | Dashboards, CRMs, portals, and forms, generated in seconds | Agents that reason, plan, and execute tasks autonomously | Multi-step flows with triggers, actions, and branching |
 
 | Taskade App Factory | Model Selection | Publish & Share |
 |:---:|:---:|:---:|
 | <a href="https://www.taskade.com/apps"><img src="https://www.taskade.com/static_images/blog/ai-app-factory/cover-2026-11-05.jpg" width="280" alt="Simple Store Manager, a Store and Inventory App Kit in the Taskade App Factory, with orders, clients and revenue on one screen."></a> | <img src="https://www.taskade.com/static_images/newsletter-gifs/posters/2026-10-16-nl-tsk1-auto-k7.webp" width="280" alt="The model menu in the Taskade Genesis prompt box, with TSK-Auto selected above TSK-Instant, TSK-Standard, TSK-Thinking and TSK-Reasoning."> | <img src="https://www.taskade.com/static_images/newsletter-gifs/2026-05-13-app-users-signin.gif" width="280" alt="A Taskade Genesis app shows its sign-in screen on a phone, next to the App Users tab in the app settings."> |
-| Browse and clone App Kits from the Taskade App Factory | Frontier models from top AI labs | Publish live apps with app sign-in. Custom domains on Pro and up |
+| Browse and clone App Kits from the Taskade App Factory | Frontier models from top AI labs | Publish live apps with app sign-in. Custom domains on Starter and up |
 
 **What you can build with Genesis:**
 
@@ -248,12 +250,12 @@ What that means in practice:
 
 | Client Portal | CRM Dashboard | Shopify-Style Storefront |
 |:---:|:---:|:---:|
-| <img src="media/apps/client-portal.gif" width="280" alt="A client portal app built with Taskade Genesis, shown with the projects and agents that run it."> | <img src="media/apps/crm-dashboard.gif" width="280" alt="A CRM app for sales teams built with Taskade Genesis, with pipeline charts, shown with the workspace that runs it."> | <img src="media/apps/storefront.gif" width="280" alt="A storefront app built with Taskade Genesis shows a candle product, a cart and a checkout page."> |
+| <img src="media/apps/client-portal.gif" width="250" alt="A client portal app built with Taskade Genesis, shown with the projects and agents that run it."> | <img src="media/apps/crm-dashboard.gif" width="250" alt="A CRM app for sales teams built with Taskade Genesis, with pipeline charts, shown with the workspace that runs it."> | <img src="media/apps/storefront.gif" width="250" alt="A storefront app built with Taskade Genesis shows a candle product, a cart and a checkout page."> |
 | Project tracking, file sharing, real-time updates | Pipeline, leads, deals, automated outreach | Product catalog, cart, checkout, from one prompt |
 
 | Habit Tracker | Project Tracker | Company Knowledge Base |
 |:---:|:---:|:---:|
-| <img src="media/apps/habit-tracker.gif" width="280" alt="A habit tracker app built with Taskade Genesis, with a streak grid and a form to add a habit."> | <img src="media/apps/project-tracker.gif" width="280" alt="A project tracker app built with Taskade Genesis, with a dashboard, a board and a task table."> | <img src="media/apps/knowledge-base.gif" width="280" alt="A company knowledge base app built with Taskade Genesis, with a knowledge graph and an agent that searches company docs."> |
+| <img src="media/apps/habit-tracker.gif" width="250" alt="A habit tracker app built with Taskade Genesis, with a streak grid and a form to add a habit."> | <img src="media/apps/project-tracker.gif" width="250" alt="A project tracker app built with Taskade Genesis, with a dashboard, a board and a task table."> | <img src="media/apps/knowledge-base.gif" width="250" alt="A company knowledge base app built with Taskade Genesis, with a knowledge graph and an agent that searches company docs."> |
 | Daily habits with streaks, analytics, reminders | Multi-view tracker with Gantt, board, and table | AI-powered search across all company docs |
 
 **Take payments from day one.** Taskade Genesis apps come with built-in Stripe checkout. Sell products, accept deposits, or run a storefront without wiring up a payment gateway yourself.
@@ -278,7 +280,7 @@ What that means in practice:
 
 | Custom AI Agents | Multi-Agent Collaboration | Agent Tools |
 |:---:|:---:|:---:|
-| <img src="media/agents/agent-generator.gif" width="280" alt="A one-line description in Generate Your AI Agent becomes a social media planner agent with instructions and tools."> | <img src="media/agents/customize-agent.gif" width="280" alt="An AI agent inside a Taskade Genesis app gets its settings changed and is published with a chat preview."> | <img src="media/features/ai-agents-tools.gif" width="280" alt="An AI agent in a Taskade project drafts a job description and a recruitment plan."> |
+| <img src="media/agents/agent-generator.gif" width="250" alt="A one-line description in Generate Your AI Agent becomes a social media planner agent with instructions and tools."> | <img src="media/agents/customize-agent.gif" width="250" alt="An AI agent inside a Taskade Genesis app gets its settings changed and is published with a chat preview."> | <img src="media/features/ai-agents-tools.gif" width="250" alt="An AI agent in a Taskade project drafts a job description and a recruitment plan."> |
 | Build agents trained on your data and workflows | Teams of agents that brainstorm, draft, and execute together | Web scraping, search, file processing, and 100+ connectors |
 
 **Watch a multi-agent team run.** Assign a goal and a team of agents plans, delegates, and executes together: researching, drafting, and handing off work without you driving each step.
@@ -317,7 +319,7 @@ What that means in practice:
 
 | Automation Workflows | AI Task Prioritization | Slash Commands |
 |:---:|:---:|:---:|
-| <img src="media/automations/automation-flows.gif" width="280" alt="A one-line prompt becomes a five-step automation with a trigger and its actions."> | <img src="media/features/ai-prioritize-tasks.gif" width="280" alt="Taskade AI prioritizes the tasks of a project from the AI action menu."> | <img src="media/features/slash-commands.gif" width="280" alt="A slash command in a Taskade project adds a due date to a task."> |
+| <img src="media/automations/automation-flows.gif" width="250" alt="A one-line prompt becomes a five-step automation with a trigger and its actions."> | <img src="media/features/ai-prioritize-tasks.gif" width="250" alt="Taskade AI prioritizes the tasks of a project from the AI action menu."> | <img src="media/features/slash-commands.gif" width="250" alt="A slash command in a Taskade project adds a due date to a task."> |
 | Multi-step flows with triggers, actions, and branching | AI prioritizes and organizes tasks automatically | Quick AI actions within any document |
 
 **Automation capabilities:**
@@ -600,7 +602,7 @@ Taskade bridges both paradigms defined by Andrej Karpathy:
 | Vibe Code an App | Pick Your AI Model | Publish & Own Your Page |
 |:---:|:---:|:---:|
 | <img src="media/genesis/click-to-edit.gif" width="280" alt="A portfolio app built with Taskade Genesis changes when you select an element and describe the edit."> | <img src="https://www.taskade.com/static_images/newsletter-gifs/posters/2026-10-16-nl-tsk1-auto-k7.webp" width="280" alt="The model menu in the Taskade Genesis prompt box, with TSK-Auto selected above TSK-Instant, TSK-Standard, TSK-Thinking and TSK-Reasoning."> | <a href="https://www.taskade.com/apps"><img src="https://www.taskade.com/static_images/community-apps/h8wjwd7pgzidhxmb-neon-crm-dashboard-pro.webp" width="280" alt="Neon CRM Pro, an App Kit in the Taskade App Factory, shows clients to contact today, pipeline value and a follow-up queue with sample data."></a> |
-| Click-to-edit visual builder, no code required | Frontier models from top AI labs | Publish to the Taskade App Factory, with analytics. Custom domains on Pro and up |
+| Click-to-edit visual builder, no code required | Frontier models from top AI labs | Publish to the Taskade App Factory, with analytics. Custom domains on Starter and up |
 
 ➡️ [**What is Vibe Coding →**](https://www.taskade.com/blog/what-is-vibe-coding) · [**Best Vibe Coding Tools →**](https://www.taskade.com/blog/best-vibe-coding-tools)
 
@@ -624,7 +626,7 @@ Taskade bridges both paradigms defined by Andrej Karpathy:
 | **Live Web Hosting** | ✓ | ✓ | ✓ | ✓ | ✓ |
 | **Background Agents** | - | - | ✓ | ✓ | ✓ |
 | **Remove Taskade Branding** | - | ✓ | ✓ | ✓ | ✓ |
-| **Connect a Domain** | - | - | Up to 10 | Unlimited | Unlimited |
+| **Connect a Domain** | - | Up to 3 | Up to 10 | Unlimited | Unlimited |
 | **White-Label & Client Delivery** | - | - | - | ✓ | ✓ |
 | **Team Collaboration** | 2 members | Basic sharing | Guests & teams | Full teams & clients | Enterprise teams |
 | **Admin Dashboard** | - | - | - | ✓ | ✓ |
@@ -644,7 +646,7 @@ Taskade bridges both paradigms defined by Andrej Karpathy:
 |---|:---:|:---:|:---:|:---:|:---:|
 | **Custom AI Agents** | 1 | 3 | Unlimited | Unlimited | Unlimited |
 | **Train Agents with Your Data** | 1 source | Up to 50 sources per agent | Up to 50 sources per agent | Up to 50 sources per agent | Up to 50 sources per agent |
-| **Knowledge Ingestion (Files & Links)** | - | ✓ | ✓ | ✓ | ✓ |
+| **Knowledge Ingestion (Files & Links)** | 1 file, no links | ✓ | ✓ | ✓ | ✓ |
 | **Agent Generator** | - | ✓ | ✓ | ✓ | ✓ |
 | **App Kits** | ✓ | ✓ | ✓ | ✓ | ✓ |
 | **Multi-Agent Teams** | - | - | ✓ | ✓ | ✓ |
@@ -675,13 +677,13 @@ Taskade bridges both paradigms defined by Andrej Karpathy:
 | Feature | Free | Starter | Pro | Business | Enterprise |
 |---|:---:|:---:|:---:|:---:|:---:|
 | **Automations** | ✓ | ✓ | Unlimited | Unlimited | Unlimited |
-| **Scheduled Workflows** | - | - | ✓ | ✓ | ✓ |
+| **Scheduled Workflows** | Hourly or less often | ✓ | ✓ | ✓ | ✓ |
 | **Agentic Workflows** | - | - | ✓ | ✓ | ✓ |
 | **Background Execution** | - | - | ✓ | ✓ | ✓ |
 | **Multi-Step Flows** | ✓ | ✓ | ✓ | ✓ | ✓ |
 | **Web Search & Scraping** | - | - | ✓ | ✓ | ✓ |
 | **Forms & AI Apps** | ✓ | ✓ | ✓ | ✓ | ✓ |
-| **API & Webhooks** | - | - | ✓ | ✓ | ✓ |
+| **API & Webhooks** | API only | API only | ✓ | ✓ | ✓ |
 
 </details>
 
@@ -713,7 +715,7 @@ Taskade bridges both paradigms defined by Andrej Karpathy:
 | **Slack, Discord, Notion, GitHub** | - | ✓ | ✓ | ✓ | ✓ |
 | **Zapier, Make, n8n** | - | ✓ | ✓ | ✓ | ✓ |
 | **Custom Integrations** | - | - | ✓ | ✓ | ✓ |
-| **API Access** | - | - | ✓ | ✓ | ✓ |
+| **API Access** | ✓ (daily limit) | ✓ | ✓ | ✓ | ✓ |
 
 </details>
 
@@ -894,7 +896,19 @@ Agentic engineering (coined by Andrej Karpathy, Feb 2026) means orchestrating AI
 <details>
 <summary><b>Is there a free plan?</b></summary>
 <br>
-Yes. Free includes 2 workspace members, 1 AI agent, and 3 Taskade Genesis apps. No credit card required. Free starts with 0 AI credits: you earn free credits by inviting a friend or a teammate, or by sharing Taskade, and you can upgrade any time. Pro is $10/mo billed annually, with 10 users and 50,000 credits a month. <a href="https://www.taskade.com/pricing">Compare plans →</a>
+Yes. Free includes 2 workspace members, 1 AI agent, and 3 Taskade Genesis apps. No credit card required. Free starts with 0 AI credits. You earn free AI credits when you clone your first app, invite a teammate or refer a friend, and you can upgrade any time. Pro is $10/mo billed annually, with 10 users and 50,000 credits a month. <a href="https://www.taskade.com/pricing">Compare plans →</a>
+</details>
+
+<details>
+<summary><b>How much does Taskade cost?</b></summary>
+<br>
+Free costs $0. Billed annually, Starter is $6 a month, Pro $10, Business $25 and Max $100. Billed monthly, Starter is $12 a month, Pro $20, Business $50 and Max $200. For Enterprise, contact sales. Each paid plan includes AI credits every month: Starter 10,000, Pro 50,000, Business 150,000, Max 600,000 and Enterprise 1.5 million. <a href="https://www.taskade.com/pricing">See all plans →</a>
+</details>
+
+<details>
+<summary><b>Can I put my app on my own domain?</b></summary>
+<br>
+Yes, on Starter and up. Starter includes up to 3 custom domains, Pro includes up to 10, and Business and higher plans have no limit. On every plan, Free included, you can share your app with a link and let visitors sign in. <a href="https://www.taskade.com/learn/genesis/custom-domains">Set up a custom domain →</a>
 </details>
 
 <details>
