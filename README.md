@@ -908,7 +908,7 @@ Free costs $0. Billed annually, Starter is $6 a month, Pro $10, Business $25 and
 <details>
 <summary><b>Can I put my app on my own domain?</b></summary>
 <br>
-Yes, on Starter and up. Starter connects up to 3 custom domains, Pro up to 10, and Business and up an unlimited number. On every plan, Free included, you can share your app with a link and let visitors sign in. <a href="https://www.taskade.com/learn/genesis/custom-domains">Set up a custom domain →</a>
+Yes, on Starter and up. Starter includes up to 3 custom domains, Pro includes up to 10, and Business and higher plans have no limit. On every plan, Free included, you can share your app with a link and let visitors sign in. <a href="https://www.taskade.com/learn/genesis/custom-domains">Set up a custom domain →</a>
 </details>
 
 <details>
