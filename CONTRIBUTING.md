@@ -64,6 +64,9 @@ Accepted apps are added to the list with a link back to you.
    sections.
 3. Open a pull request describing what changed and why.
 
+An AI agent that edits this repository reads [AGENTS.md](AGENTS.md) first. It lists the
+live pages to take each product fact from.
+
 ### Style guide
 
 - **Audience:** non-technical, outcome-first. Lead with the benefit, then the how.

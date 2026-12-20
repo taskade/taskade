@@ -28,7 +28,9 @@
 [![Badge that opens the Taskade changelog.](https://img.shields.io/badge/Changelog-333?style=for-the-badge)](https://www.taskade.com/changelog)
 [![Badge that opens the Taskade release roundups on GitHub.](https://img.shields.io/badge/Releases-333?style=for-the-badge)](https://github.com/taskade/taskade/releases)
 
-**For developers and AI agents:** [Claude Code plugin](#claude-code-plugin) · [SKILL.md](https://www.taskade.com/SKILL.md) · [Hosted MCP server](https://www.taskade.com/mcp) · [REST API](https://www.taskade.com/api/documentation/v2) · [llms.txt](https://www.taskade.com/llms.txt)
+**For developers and AI agents:** [Claude Code plugin](#claude-code-plugin) · [SKILL.md](https://www.taskade.com/SKILL.md) · Hosted MCP server: `https://www.taskade.com/mcp` · Skills: `npx skills add taskade/skills` · [llms.txt](https://www.taskade.com/llms.txt)
+
+**Docs:** [docs.taskade.com](https://docs.taskade.com) ([source](https://github.com/taskade/docs)) · [Developer docs](https://www.taskade.com/docs) · [REST API v1](https://www.taskade.com/api/documentation/v1) · [Action API v2](https://www.taskade.com/api/documentation/v2)
 
 <br>
 
@@ -544,7 +546,7 @@ Then run `/mcp` in Claude Code, select the Taskade server, and sign in. The plug
 
 ### Public API
 
-Build on Taskade with the REST API. Manage workspaces, projects, tasks, and AI agents programmatically.
+Build on Taskade with two HTTP APIs. REST API v1 has a path for each resource. Action API v2 has one `POST` for each named action. Manage workspaces, projects, tasks, and AI agents programmatically.
 
 ```bash
 # List your workspaces
@@ -554,13 +556,14 @@ curl -X POST "https://www.taskade.com/api/v2/listSpaces" \
   -d '{}'
 ```
 
-Create a key in [Settings > API](https://www.taskade.com/settings/api). 📖 [**API Reference (v2) →**](https://www.taskade.com/api/documentation/v2)
+Create a key in [Settings > API](https://www.taskade.com/settings/api). 📖 [**API Reference (v2) →**](https://www.taskade.com/api/documentation/v2) · [**API Reference (v1) →**](https://www.taskade.com/api/documentation/v1) · [**Developer docs →**](https://www.taskade.com/docs)
 
 ### Developer Tools
 
 | Tool | Description |
 |---|---|
-| **[REST API v2](https://www.taskade.com/api/documentation/v2)** | Workspace, project, task, and agent management |
+| **[REST API v1](https://www.taskade.com/api/documentation/v1)** | Resource paths for workspaces, projects, tasks, agents, folders, and media |
+| **[Action API v2](https://www.taskade.com/api/documentation/v2)** | One `POST` for each named action: workspace, project, task, and agent management |
 | **[MCP Server](https://github.com/taskade/mcp)** | Hosted at `https://www.taskade.com/mcp`, for Claude, ChatGPT, Grok Build (formerly Cursor), VS Code, and Codex |
 | **[Agent API](https://www.taskade.com/docs)** | Deploy and manage agents programmatically |
 | **[Integration Kit](https://github.com/taskade/integrations)** | Open-source Zapier/n8n actions & triggers built on the public API |
@@ -755,13 +758,13 @@ Taskade bridges both paradigms defined by Andrej Karpathy:
 | | |
 |:---:|:---:|
 | **150K+** live apps | **500K+** agents deployed |
-| **100+** integrations | **4.7/5** rating on Capterra and Product Hunt |
+| **100+** integrations | **4.6/5** rating on Trustpilot and Capterra |
 
 <br>
 
 **Y Combinator S19** · **Product Hunt #1 Product of the Day** · **G2 High Performer**
 
-Rated **4.7/5** on Capterra · Product Hunt, and **4.6/5** on Trustpilot
+Rated **4.6/5** on Trustpilot and Capterra, **4.68/5** on Product Hunt, and **4.5/5** on G2 (December 2026). [Read the reviews →](https://www.taskade.com/reviews)
 
 </div>
 
@@ -834,7 +837,7 @@ Yes. Taskade Genesis builds complete apps from natural language prompts. Describ
 </details>
 
 <details>
-<summary><b>How does Taskade compare to Cursor, Bolt, or Lovable?</b></summary>
+<summary><b>How does Taskade compare to Grok Build (formerly Cursor), Bolt, or Lovable?</b></summary>
 <br>
 Taskade Genesis gives you a live, hosted app, not only source code. It creates deployed, intelligent living systems with built-in AI agents, workflow automations, and databases. A new app usually goes live at an unlisted link when its first build ends. On Pro and up, you can also export the app code to GitHub. Pricing starts at $0/month.
 </details>
@@ -848,7 +851,7 @@ Taskade runs your work with AI agents that think and act, automations that run 2
 <details>
 <summary><b>What AI models does Taskade use?</b></summary>
 <br>
-Taskade provides frontier AI models, such as OpenAI GPT, open-weight models, and more. Auto picks a model for each task, and you can pick a different model for each agent. On Pro and up, connect your own API key (BYOK) to use Anthropic Claude and Google Gemini models too. Business and up add more providers, such as OpenRouter, Groq, Mistral and DeepSeek. The provider bills the model use. [Set up BYOK →](https://www.taskade.com/learn/account/byok)
+Taskade provides frontier AI models, such as OpenAI GPT, open-weight models, and more. Auto picks a model for each task, and you can pick a different model for each agent. On Pro and up, connect your own API key (BYOK) to use Anthropic Claude and Google Gemini models too. Business and up add more providers, such as OpenRouter, Groq, Mistral and DeepSeek. The provider bills the model use. <a href="https://www.taskade.com/models">See every model →</a> · <a href="https://www.taskade.com/learn/account/byok">Set up BYOK →</a>
 </details>
 
 <details>
