@@ -26,6 +26,7 @@
 [![Badge that opens the Taskade API docs.](https://img.shields.io/badge/API_Docs-333?style=for-the-badge)](https://www.taskade.com/docs)
 [![Badge that opens the Taskade MCP server repo.](https://img.shields.io/badge/MCP_Server-333?style=for-the-badge)](https://github.com/taskade/mcp)
 [![Badge that opens the Taskade changelog.](https://img.shields.io/badge/Changelog-333?style=for-the-badge)](https://www.taskade.com/changelog)
+[![Badge that opens the Taskade release roundups on GitHub.](https://img.shields.io/badge/Releases-333?style=for-the-badge)](https://github.com/taskade/taskade/releases)
 
 **For developers and AI agents:** [Claude Code plugin](#claude-code-plugin) · [SKILL.md](https://www.taskade.com/SKILL.md) · [Hosted MCP server](https://www.taskade.com/mcp) · [REST API](https://www.taskade.com/api/documentation/v2) · [llms.txt](https://www.taskade.com/llms.txt)
 
@@ -776,7 +777,7 @@ Create your account and start building immediately. No credit card required.
 
 | | Free | Starter | Pro | Business | Max | Enterprise |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Monthly** | $0 | — | $20/mo | $50/mo | $200/mo | [Contact sales](https://www.taskade.com/contact) |
+| **Monthly** | $0 | $12/mo | $20/mo | $50/mo | $200/mo | [Contact sales](https://www.taskade.com/contact) |
 | **Annual** | $0 | $6/mo | $10/mo | $25/mo | $100/mo | Contact sales |
 | **Users included** | 2 | 3 | 10 | Unlimited | Unlimited | Unlimited |
 | **AI Agents** | 1 | 3 | Unlimited | Unlimited | Unlimited | Unlimited |
@@ -799,7 +800,7 @@ The annual row is billed annually. Every limit is shared by the workspace. Full 
 | 🌐 Apps | [taskade.com/apps](https://www.taskade.com/apps) · [categories](https://www.taskade.com/apps/categories) |
 | 📖 API Documentation | [taskade.com/docs](https://www.taskade.com/docs) |
 | 🔌 MCP Server | [github.com/taskade/mcp](https://github.com/taskade/mcp) |
-| 📰 Changelog | [taskade.com/changelog](https://www.taskade.com/changelog) |
+| 📰 Changelog | [taskade.com/changelog](https://www.taskade.com/changelog) · [GitHub releases](https://github.com/taskade/taskade/releases) · [RSS](https://www.taskade.com/changelog/feed.xml) |
 | 📚 Learn | [taskade.com/learn](https://www.taskade.com/learn) |
 | 🤖 llms.txt | [taskade.com/llms.txt](https://www.taskade.com/llms.txt) |
 
@@ -1011,6 +1012,7 @@ Taskade is more than this repo. Explore the rest of the ecosystem (and star what
 - [Taskade developer docs](https://www.taskade.com/docs)
 - [Taskade MCP server docs](https://www.taskade.com/docs/mcp)
 - [Taskade changelog](https://www.taskade.com/changelog)
+- [Taskade release roundups on GitHub](https://github.com/taskade/taskade/releases)
 - [Taskade blog](https://www.taskade.com/blog)
 - [Taskade templates](https://www.taskade.com/templates)
 
