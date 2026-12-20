@@ -777,7 +777,7 @@ Create your account and start building immediately. No credit card required.
 
 | | Free | Starter | Pro | Business | Max | Enterprise |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Monthly** | $0 | — | $20/mo | $50/mo | $200/mo | [Contact sales](https://www.taskade.com/contact) |
+| **Monthly** | $0 | $12/mo | $20/mo | $50/mo | $200/mo | [Contact sales](https://www.taskade.com/contact) |
 | **Annual** | $0 | $6/mo | $10/mo | $25/mo | $100/mo | Contact sales |
 | **Users included** | 2 | 3 | 10 | Unlimited | Unlimited | Unlimited |
 | **AI Agents** | 1 | 3 | Unlimited | Unlimited | Unlimited | Unlimited |
