@@ -20,7 +20,7 @@ Take each product fact from a live page on the day of the edit, not from memory 
 
 ## Rules for an edit
 
-- Read [CONTRIBUTING.md](CONTRIBUTING.md) first. Its style guide applies to every page.
+- Read [CONTRIBUTING.md](CONTRIBUTING.md) before you edit a file. Its style guide applies to every page.
 - Keep a change additive where possible, and do not remove a section that works.
 - Add or change a price, a plan limit or a count only after you confirm it on the pricing page.
 - For AI models, link the model directory. Do not copy a model list into this repository, because the list changes.
