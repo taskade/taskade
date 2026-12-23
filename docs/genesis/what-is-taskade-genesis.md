@@ -47,7 +47,7 @@ When you describe an app, here is what actually gets created — and what each p
 | **A user interface** | Screens your team and customers actually use — dashboards, forms, tables, and views — generated to fit the app you described. |
 | **Login and authentication** | Real accounts and sign-in on every plan. You control who gets in, and sign-in confirms who each person is. To show each person only their own records, you turn on a separate setting. |
 | **Payments** | Stripe-backed checkout and paywalls built in, so the app can charge customers and log orders without third-party plumbing. |
-| **A custom domain** | Publish on your own web address (`yourbrand.com`) instead of a generic shared link (Pro and up). |
+| **A custom domain** | Publish on your own web address (`yourbrand.com`) instead of a generic shared link (Starter and up). |
 | **Hosting** | The app runs at a live URL. There is nothing to deploy, no server to rent, no DevOps to learn. |
 
 The short version: Genesis generates a running *product*, not only *code*.
