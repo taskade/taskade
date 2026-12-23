@@ -120,7 +120,7 @@ An app that lives at a random URL feels like a tool you rent. One on your own do
 
 1. **Finish and test it.** Add real data, click through the screens, confirm the agents and automations behave, check that login gates the app. Publish only what you'd actually use.
 2. **Publish from Genesis.** The cloned-and-customized app becomes a hosted, live application with sign-in — no deploy step, no server to manage, no engineer to ask.
-3. **Connect a domain you own (Pro plan and up).** Point an address like `portal.yourcompany.com` at the published app so people reach it somewhere that looks and feels like yours.
+3. **Connect a domain you own (Starter plan and up).** Point an address like `portal.yourcompany.com` at the published app so people reach it somewhere that looks and feels like yours.
 4. **Invite people and set access.** Send the sign-in link and control who sees and edits what. The login layer you added earlier does its job from here on.
 
 From your users' side, the result is simple: they go to your URL, sign in, and use an app that looks like yours — because it is. They never know it started as a clone.

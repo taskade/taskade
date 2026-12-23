@@ -155,7 +155,7 @@ Yes. Checkout is powered by Stripe, connected to your own Stripe account, so rea
 No. You describe the store in plain English and Genesis builds it. Editing, adding products, and changing automations are all done by clicking or by asking — never by writing code. This page is written for the non-technical-but-systems-literate builder who wants to ship a real store without waiting on engineering.
 
 **Can I use my own domain?**
-Yes. You can publish to a Taskade-hosted URL, or on Pro and up connect a custom domain so customers see your brand. Hosting and SSL are handled.
+Yes. You can publish to a Taskade-hosted URL, or on Starter and up connect a custom domain so customers see your brand. Hosting and SSL are handled.
 
 **Who holds the money and pays the fees?**
 You connect your own Stripe account, so revenue flows directly to you under Stripe's standard fee structure. Taskade isn't a payment middleman taking a cut of your sales.

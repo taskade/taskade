@@ -48,7 +48,7 @@ From a prompt like the one above, Genesis builds a complete application — not 
 | **AI agents** | The Deal Coach and Follow-up Writer, wired to read and act on the CRM's data. | The CRM does work *for* the team instead of only storing what the team typed. |
 | **Follow-up automations** | The rules you described — e.g. draft a follow-up after 7 quiet days, create an onboarding task when a deal is Won. | The boring, easy-to-skip hygiene happens on its own. |
 | **Login / auth** | Sign-in so only the people you invite can reach the app. Sign-in confirms who each person is; showing each person only their own records is a separate setting. | It is a real business app, gated, not a public link anyone can wander into. |
-| **Custom domain** | Publish the app on a URL you own (e.g. `crm.yourcompany.com`), on Pro and up. | It feels like *your* software, because it is. |
+| **Custom domain** | Publish the app on a URL you own (e.g. `crm.yourcompany.com`), on Starter and up. | It feels like *your* software, because it is. |
 | **Payments (optional)** | If you ask for it, Stripe-style checkout so the app can take payments. | Useful when the CRM doubles as a client portal or sells something. Skip it for an internal CRM. |
 
 A way to picture how the pieces sit together:
