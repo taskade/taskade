@@ -566,7 +566,7 @@ Create a key in [Settings > API](https://www.taskade.com/settings/api). 📖 [**
 | **[Action API v2](https://www.taskade.com/api/documentation/v2)** | One `POST` for each named action: workspace, project, task, and agent management |
 | **[MCP Server](https://github.com/taskade/mcp)** | Hosted at `https://www.taskade.com/mcp`, for Claude, ChatGPT, Grok Build (formerly Cursor), VS Code, and Codex |
 | **[Agent API](https://www.taskade.com/docs)** | Deploy and manage agents programmatically |
-| **[Integration Kit](https://github.com/taskade/integrations)** | Open-source Zapier, Make and Dify apps built on the public API. The n8n node is in [taskade/n8n-nodes-taskade](https://github.com/taskade/n8n-nodes-taskade) |
+| **[Integration Kit](https://github.com/taskade/integrations)** | Open-source Zapier, Make and Dify apps, plus LangChain and Mastra toolkits, built on the public API. The n8n node is in [taskade/n8n-nodes-taskade](https://github.com/taskade/n8n-nodes-taskade) |
 | **[Webhooks](https://docs.taskade.com/developers/webhooks)** | Receive real-time events from your workspace |
 | **[OAuth 2.0](https://docs.taskade.com/developers/authentication)** | Secure third-party authentication |
 | **[BYOK](https://www.taskade.com/learn/account/byok)** | Bring your own AI provider key: OpenAI, Anthropic and Google on Pro and up, and more providers, such as OpenRouter, Groq and Mistral, on Business and up. The key runs agents, Taskade EVE and automation AI steps |
@@ -1041,7 +1041,7 @@ Taskade is more than this repo. Explore the rest of the ecosystem (and star what
 - [taskade/mcp: the Taskade MCP server and agent plugin](https://github.com/taskade/mcp)
 - [taskade/skills: agent skills for Taskade](https://github.com/taskade/skills)
 - [taskade/docs: source of the Taskade docs](https://github.com/taskade/docs)
-- [taskade/integrations: the Taskade Integration Kit for Zapier, Make and Dify](https://github.com/taskade/integrations)
+- [taskade/integrations: the Taskade Integration Kit for Zapier, Make, Dify, LangChain and Mastra](https://github.com/taskade/integrations)
 - [taskade/n8n-nodes-taskade: the official Taskade node for n8n](https://github.com/taskade/n8n-nodes-taskade)
 - [taskade/taskade-action: a GitHub Action that creates and completes Taskade tasks](https://github.com/taskade/taskade-action)
 - [taskade/awesome-vibe-coding: a curated list of vibe-coding tools](https://github.com/taskade/awesome-vibe-coding)
