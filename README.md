@@ -566,6 +566,7 @@ Create a key in [Settings > API](https://www.taskade.com/settings/api). 📖 [**
 | **[REST API v1](https://www.taskade.com/api/documentation/v1)** | Resource paths for workspaces, projects, tasks, agents, folders, and media |
 | **[Action API v2](https://www.taskade.com/api/documentation/v2)** | One `POST` for each named action: workspace, project, task, and agent management |
 | **[MCP Server](https://github.com/taskade/mcp)** | Hosted at `https://www.taskade.com/mcp`, for Claude, ChatGPT, Grok Build (formerly Cursor), VS Code, and Codex |
+| **[CLI](https://github.com/taskade/cli)** | Connects Claude Code, Codex, Grok Build (formerly Cursor), or VS Code to the hosted MCP server with `npx @taskade/cli plug`, and checks the connection with `npx @taskade/cli doctor` |
 | **[Agent API](https://www.taskade.com/docs)** | Deploy and manage agents programmatically |
 | **[Integration Kit](https://github.com/taskade/integrations)** | Open-source Zapier, Make and Dify apps, plus LangChain and Mastra toolkits, built on the public API. The n8n node is in [taskade/n8n-nodes-taskade](https://github.com/taskade/n8n-nodes-taskade) |
 | **[Webhooks](https://docs.taskade.com/developers/webhooks)** | Receive real-time events from your workspace |
@@ -1041,6 +1042,7 @@ Taskade is more than this repo. Explore the rest of the ecosystem (and star what
 
 - [taskade/mcp: the Taskade MCP server and agent plugin](https://github.com/taskade/mcp)
 - [taskade/skills: agent skills for Taskade](https://github.com/taskade/skills)
+- [taskade/cli: connect an AI client to Taskade from a terminal](https://github.com/taskade/cli)
 - [taskade/docs: source of the Taskade docs](https://github.com/taskade/docs)
 - [taskade/integrations: the Taskade Integration Kit for Zapier, Make, Dify, LangChain and Mastra](https://github.com/taskade/integrations)
 - [taskade/n8n-nodes-taskade: the official Taskade node for n8n](https://github.com/taskade/n8n-nodes-taskade)
