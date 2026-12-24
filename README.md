@@ -527,7 +527,8 @@ Work in your Taskade workspace from Claude, ChatGPT, Grok Build (formerly Cursor
 | Your tool | How to connect |
 |---|---|
 | **Claude Code** | Install the Taskade plugin (below). It connects the hosted MCP server and adds the Taskade skills. |
-| **Claude, ChatGPT, Grok Build (formerly Cursor), VS Code, Codex** | Add the hosted MCP server `https://www.taskade.com/mcp` and sign in with your Taskade account (OAuth). |
+| **ChatGPT** | Open the [Taskade plugin in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6adaa1c62afc8191b378f12c8a6ea023), select **Connect**, and sign in to Taskade. |
+| **Claude, Grok Build (formerly Cursor), VS Code, Codex** | Add the hosted MCP server `https://www.taskade.com/mcp` and sign in with your Taskade account (OAuth). |
 | **Any other agent** | Tell it: `Set up Taskade for me. Read and follow https://www.taskade.com/SKILL.md`. Or run `npx skills add https://www.taskade.com`. |
 | **Stdio-only clients and scripts** | Run `npx -y @taskade/mcp-server` with a [personal access token](https://www.taskade.com/settings/api) in the `TASKADE_API_KEY` environment variable. [Setup →](https://github.com/taskade/mcp/tree/main/packages/server) |
 
