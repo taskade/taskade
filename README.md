@@ -16,7 +16,7 @@
 
 | [**Build an app from a prompt →**](https://www.taskade.com/create) | [**Clone an App Kit →**](https://www.taskade.com/apps) | [**Connect your AI agent →**](#use-taskade-from-your-ai-agent) |
 |:---:|:---:|:---:|
-| Describe it. Taskade EVE builds it.<br>**[Start building free at taskade.com/create →](https://www.taskade.com/create)** | Open a ready-made app in the Taskade App Factory and clone it into your workspace. | Tell your agent:<br>`Set up Taskade for me. Read and follow https://www.taskade.com/SKILL.md` |
+| Describe it. Taskade EVE builds it.<br>**[Start building at taskade.com/create →](https://www.taskade.com/create)** | Open a ready-made app in the Taskade App Factory and clone it into your workspace. | Tell your agent:<br>`Set up Taskade for me. Read and follow https://www.taskade.com/SKILL.md` |
 
 <sub>This repo holds public docs, honest comparisons, and clone-ready App Kits. It is not the product source. Bug reports and doc fixes are welcome.</sub>
 
@@ -135,7 +135,7 @@ Built on **Workspace DNA**: three interconnected pillars that make every workspa
 
 Taskade is not a static tool. It's **living software**, where every app you create is connected to your data, powered by AI, and automated from day one.
 
-> **TL;DR:** Taskade Genesis is the only AI app builder that delivers living software with built-in agents, automations, and 100+ integrations. 150,000+ apps built since launch. One prompt to production. Starting at $0/month. [Try it free →](https://www.taskade.com/create)
+> **TL;DR:** Taskade Genesis builds a working app from one prompt, with its own data, AI agents, and automations. It works with 100+ integrations, and Taskade hosts 150,000+ apps. [Build an app →](https://www.taskade.com/create)
 
 ```
 ┌──────────────────────────────────────────────────────────────┐
@@ -520,7 +520,7 @@ Build and run Taskade apps from the AI chat you already use, in three steps:
 2. **Build an app.** Describe the app. Your agent sends the request to Taskade EVE, you click **Run** in Taskade, and Taskade EVE builds the app with its projects, AI agents, and automations. A build uses AI credits.
 3. **Clone an App Kit.** Ask your agent to find an App Kit in the [Taskade App Factory](https://www.taskade.com/apps) and copy it into your workspace. The copy starts as a draft that you make yours with your own data.
 
-The hosted MCP server works on every Taskade plan, Free included. Each person gets a daily number of MCP calls, set by the plan of the workspace. The skills are free and open source in [taskade/skills](https://github.com/taskade/skills). The plugin and the local MCP package are in [taskade/mcp](https://github.com/taskade/mcp).
+The hosted MCP server works on every Taskade plan, Free included. Each person gets a daily number of MCP calls, set by the plan of the workspace. The skills are open source in [taskade/skills](https://github.com/taskade/skills). The plugin and the local MCP package are in [taskade/mcp](https://github.com/taskade/mcp).
 
 Work in your Taskade workspace from Claude, ChatGPT, Grok Build (formerly Cursor), VS Code, Codex, or any agent that speaks MCP. Pick the door that fits your tool:
 
@@ -773,11 +773,11 @@ Rated **4.6/5** on Trustpilot and Capterra, **4.68/5** on Product Hunt, and **4.
 
 ## Getting Started
 
-### 1. Sign up for free
+### 1. Create your account
 
 Create your account and start building immediately. No credit card required.
 
-➡️ [**Get Started Free →**](https://www.taskade.com/signup) · [**Start Creating →**](https://www.taskade.com/create)
+➡️ [**Create your account →**](https://www.taskade.com/signup) · [**Start Creating →**](https://www.taskade.com/create)
 
 ### 2. Choose your plan
 
